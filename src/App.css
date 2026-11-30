@@ -1,0 +1,311 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Segoe UI", Arial, sans-serif;
+}
+
+.main-container {
+  min-height: 100vh;
+  width: 100%;
+  background: linear-gradient(135deg, #f5eaff, #e4d5ff, #d8c5ff);
+  display: flex;
+  flex-direction: column;
+}
+
+/* Header */
+
+.top-header {
+  height: 75px;
+  width: 100%;
+  padding: 0 7%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: rgba(255, 255, 255, 0.65);
+  border-bottom: 1px solid rgba(255,255,255,0.8);
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: #6525a5;
+  font-size: 20px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+.brand-icon {
+  width: 38px;
+  height: 38px;
+  background: #8b5cf6;
+  color: white;
+  border-radius: 12px;
+  display: grid;
+  place-items: center;
+  font-size: 23px;
+}
+
+.header-tag {
+  color: #8052b7;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+/* Main section */
+
+.calculator-section {
+  flex: 1;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 35px 20px;
+}
+
+.welcome-section {
+  text-align: center;
+  margin-bottom: 25px;
+}
+
+.welcome-tag {
+  color: #8b5cf6;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 4px;
+}
+
+.welcome-section h1 {
+  color: #44206e;
+  font-size: clamp(28px, 4vw, 40px);
+  margin: 10px 0;
+}
+
+.welcome-section p {
+  color: #806a9b;
+  font-size: 15px;
+}
+
+/* Calculator */
+
+.calculator-card {
+  width: 100%;
+  max-width: 410px;
+  background: #ffffff;
+  padding: 25px;
+  border-radius: 25px;
+  box-shadow: 0 20px 60px rgba(80, 35, 130, 0.18);
+}
+
+.calculator-heading {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 18px;
+  color: #7950a9;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 1px;
+}
+
+.online-dot {
+  color: #16a36a;
+}
+
+/* Display */
+
+.screen {
+  min-height: 115px;
+  background: #f5efff;
+  border: 1px solid #e9ddff;
+  border-radius: 16px;
+  padding: 18px;
+  margin-bottom: 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  align-items: flex-end;
+  overflow: hidden;
+}
+
+.history {
+  color: #a18ab9;
+  font-size: 14px;
+  min-height: 20px;
+}
+
+.display {
+  width: 100%;
+  text-align: right;
+  color: #4c2179;
+  font-size: clamp(30px, 7vw, 42px);
+  font-weight: 800;
+  overflow-x: auto;
+  white-space: nowrap;
+}
+
+/* Buttons */
+
+.button-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 12px;
+}
+
+.calc-button {
+  height: 65px;
+  border: none;
+  border-radius: 14px;
+  font-size: 22px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.number {
+  background: #f5f1fa;
+  color: #482b68;
+}
+
+.number:hover {
+  background: #e8d9fa;
+  transform: translateY(-2px);
+}
+
+.operator {
+  background: #e8d9ff;
+  color: #793cc1;
+}
+
+.operator:hover {
+  background: #d7baff;
+}
+
+.special {
+  background: #fce4ed;
+  color: #d43d75;
+}
+
+.special:hover {
+  background: #f9ccdd;
+}
+
+.equal {
+  background: linear-gradient(135deg, #9254e9, #6725bd);
+  color: white;
+}
+
+.equal:hover {
+  background: #6725bd;
+  transform: translateY(-2px);
+}
+
+.zero {
+  grid-column: span 2;
+}
+
+.calc-button:active {
+  transform: scale(0.94);
+}
+
+.keyboard-hint {
+  text-align: center;
+  color: #a18ab9;
+  font-size: 11px;
+  margin-top: 18px;
+}
+
+/* Developer */
+
+.developer {
+  text-align: center;
+  margin-top: 30px;
+}
+
+.developer span {
+  color: #9675b5;
+  font-size: 10px;
+  letter-spacing: 3px;
+  font-weight: 800;
+}
+
+.developer h2 {
+  color: #6525a5;
+  font-size: 23px;
+  margin: 5px 0;
+}
+
+.developer p {
+  color: #927baa;
+  font-size: 13px;
+}
+
+/* Footer */
+
+.bottom-footer {
+  padding: 18px;
+  text-align: center;
+  background: rgba(255,255,255,0.45);
+  color: #8c70a8;
+  font-size: 12px;
+}
+
+/* Responsive design */
+
+@media (max-width: 500px) {
+  .top-header {
+    height: 65px;
+    padding: 0 20px;
+  }
+
+  .brand {
+    font-size: 16px;
+  }
+
+  .header-tag {
+    font-size: 9px;
+  }
+
+  .calculator-section {
+    padding: 30px 15px;
+  }
+
+  .calculator-card {
+    padding: 20px;
+    border-radius: 20px;
+  }
+
+  .calc-button {
+    height: 60px;
+    font-size: 20px;
+  }
+
+  .button-grid {
+    gap: 9px;
+  }
+}
+
+@media (max-height: 750px) {
+  .calculator-section {
+    padding-top: 20px;
+    padding-bottom: 20px;
+  }
+
+  .welcome-section {
+    margin-bottom: 15px;
+  }
+
+  .developer {
+    margin-top: 18px;
+  }
+
+  .calc-button {
+    height: 55px;
+  }
+}
