@@ -306,8 +306,8 @@ body {
 
 
 ## OUTPUT
-![alt text](image.png)
-![alt text](image-1.png)
+![alt text](<Screenshot 2026-11-30 154137-1.png>)
 
+![alt text](<Screenshot 2026-11-30 154410.png>)
 ## RESULT
 The program for developing a simple calculator in React.js is executed successfully.
